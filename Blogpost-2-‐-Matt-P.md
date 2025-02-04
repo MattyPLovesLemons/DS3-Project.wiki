@@ -19,13 +19,12 @@ Ideas\
 \
 I have many ideas on what locations we can do. 
 * Doing it local, so a location or street in Ottawa could be interesting such as the Byward market or the parliaments due to them having large transformations throughout time. Of course it is Ottawa so people may want to branch out to new places.
-\
+
 * The Sagrada Família Church could be very interesting to do based on its fascinating history as it is still under construction and has been for over 140 years. The Sagrada Família has gone through so much, different designers, the death of its creator, surviving a civil war, and much more. The Building is also extremely unique thanks to Gaudi's design.
 
 ![familia](https://github.com/user-attachments/assets/a25ac5fb-320c-4f9a-be4b-b72769dc469b)
 
-* Doing an ancient building or compound could be interesting too. Pompeii could be interesting to create. Ancient Knossos or the Acropolis of Athens could be interesting too as it would be interesting to see these ancient places in its prime.  Places Like the Acropolis has many stages in its history, from creation, Greek temple, abandonment, transformation into a mosques and later a church, and further destruction in recent wars.\
+* Doing an ancient building or compound could be interesting too. Pompeii could be interesting to create. Ancient Knossos or the Acropolis of Athens could be interesting too as it would be interesting to see these ancient places in its prime.  Places Like the Acropolis has many stages in its history, from creation, Greek temple, abandonment, transformation into a mosques and later a church, and further destruction in recent wars.
  
 ![konoss](https://github.com/user-attachments/assets/fc519e79-08d2-4bbb-82a0-3866535a8b67)
 
--
