@@ -1,6 +1,6 @@
 # Further Brainstorming and Idea Refinement
 Blogpost for milestone 2\
-Meeting time this week: Hour and 24 minutes\
+Meeting time this week (Done Monday): Hour and 24 minutes\ 
 \
 This week we went back to the drawing board as new ideas were brough up and the scope of the project has broadened. \
 This week our class went to the Design Exchange at the OAG to learn more about the space and further learn what is wanted out of this VR experience project. It was interesting to tour around the maker space and see past projects created in the space. The project seems quite broad with a highlight point of creating a space that has unique interactions with this virtual space. Creating a collection that is truly unique to this medium.\
@@ -27,4 +27,5 @@ I have a few ideas on what locations we can do.
 * Doing an ancient building or compound could be interesting too. Pompeii could be interesting to create. Ancient Knossos or the Acropolis of Athens could be interesting too as it would be interesting to see these ancient places in its prime.  Places Like the Acropolis has many stages in its history, from creation, Greek temple, abandonment, transformation into a mosques and later a church, and further destruction in recent wars.
  
 ![konoss](https://github.com/user-attachments/assets/fc519e79-08d2-4bbb-82a0-3866535a8b67)
+While we may have not gotten to detailed with our idea so far we at least have succussed in finding a concept that everyone likes and wants to work on. By next week's meeting we should have figured out a specific building or location to based our project on and research should get started.
 
