@@ -13,11 +13,11 @@ Below: Example of the stages we could explore with an example of the Notre Dame 
 ![notre22](https://github.com/user-attachments/assets/2e757693-f4bc-44a3-aaee-2771ce632e5e)
 
 
-We decided to all leave and and figure out what are some buildings/locations that would work best to explore their history. By the next scrum meeting we should have specific though out ideas to pitch to decided which is the strongest.\
+We decided to all leave and and figure out what are some buildings/locations that would work best to explore their history. By the next scrum meeting we should have specific though out ideas to pitch to decided which is the strongest.
+
+## Ideas
 \
-Ideas\
-\
-I have many ideas on what locations we can do. 
+I have a few ideas on what locations we can do. 
 * Doing it local, so a location or street in Ottawa could be interesting such as the Byward market or the parliaments due to them having large transformations throughout time. Of course it is Ottawa so people may want to branch out to new places.
 
 * The Sagrada Família Church could be very interesting to do based on its fascinating history as it is still under construction and has been for over 140 years. The Sagrada Família has gone through so much, different designers, the death of its creator, surviving a civil war, and much more. The Building is also extremely unique thanks to Gaudi's design.
