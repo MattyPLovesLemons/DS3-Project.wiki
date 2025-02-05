@@ -1,0 +1,2 @@
+# Overview
+This week I researched and planned some ideas of what my group could pursue for our term project. After the field trip to Artengine last week, and with one of my group members asking if architecture 
