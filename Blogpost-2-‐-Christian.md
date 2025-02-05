@@ -1,5 +1,7 @@
 Time spent: 2 hours and 42 minutes
 
+(Sorry if some of the images broke, can't figure out how to fix them)
+
 ## Overview
 This week I researched and planned some ideas of what my group could pursue for our term project. We learnt this past week that the assignment instructions were incorrect about needing to be Canadian history related but was instead open to any type of art. During the field trip to Artengine last week, one of my group members asked if architecture would count as an acceptable art piece for this assignment. After getting confirmation that it would be acceptable, my passion for architecture took over and I started to come up with some ideas. 
 
