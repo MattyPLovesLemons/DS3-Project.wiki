@@ -28,9 +28,9 @@ During it's prime the Colosseum was used as an event place, usually hosting perf
 There are many tunnels seen in the photo above to use as possibly rooms for our experience.
 
 ## After the Meeting
-It was decided that before we dive right into the proposal it would be best if we all broke apart and did some research on the Colosseum's history. We decided it would also be wise to run this proposed idea through with Anthony before getting too far incase of possible problems this idea could bring up. Roles were also decided upon for the project. We decided on core areas that will make up this project such as programming, UI/UX, modelling, and research. We each took a primary area to focus and a secondary, with the option to dive into more areas if desired.
-
-
+It was decided that before we dive right into the proposal it would be best if we all broke apart and did some research on the Colosseum's history. We decided it would also be wise to run this proposed idea through with Anthony before getting too far incase of possible problems this idea could bring up. Roles were also decided upon for the project. We decided on core areas that will make up this project such as programming, UI/UX, modelling, and research. We each took a primary area to focus and a secondary, with the option to dive into more areas if desired. 
+\
+Later I looked at around Circles and how to get it up and running. I still have to spend more time, however hopefully I have something running by wednesday.
 
 
 ## Challenges 
