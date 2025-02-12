@@ -26,3 +26,9 @@ After the construction of the Colosseum was complete, it was used to host numero
 
 ## Roles
 It was decided during our group meeting that we would each take on a primary and secondary role. We based each on each person's interests and strengths, and everyone seems to be happy with the roles that have been assigned. I was assigned as a texturer as my primary role, and a researcher as my secondary role. This was due to my success in texturing the furniture for our group project in Design Studio 2. My secondary role was assigned due to my interest in history, especially surrounding Italy and the Roman Empire. 
+
+## Potential Obstacles
+While the idea we have come up with is sound and so far fits the requirements of this assignment, there are potential ways that we can come up short of the assignment requirements in the way we implement certain things. This includes interactivity, which if not done right could really fall flat. I suggested that we put the viewer in a room relevant to a piece of art of some sort and have a way to let the viewer interact with it, like pick it up and view it or have a pop-up with information on it when you click on it. 
+
+## Next Steps
+After our scrum meeting on the 12th, we are going to do a group meeting to discuss the next steps on how we are going to start designing the environment for this assignment. We will also work on our proposal and alpha presentation which are both due on Friday.  
