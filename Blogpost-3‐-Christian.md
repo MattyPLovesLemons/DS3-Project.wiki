@@ -20,6 +20,7 @@ As mentioned in the previous section, we chose the Colosseum due to its rich his
 ![colosseum-being-constructed-in-75-AD](https://github.com/user-attachments/assets/f0e9cc99-a945-4799-b16d-4662c91c322d)
 ![colosseum-03](https://github.com/user-attachments/assets/c08868e0-eb44-4281-be4d-4fac529d1a98)
 ![main-qimg-f680a21c35a7f792e25fe72c7f6c4be9-lq](https://github.com/user-attachments/assets/475cf285-a5fc-4943-b39e-27c1db2ec706)
+
 After the construction of the Colosseum was complete, it was used to host numerous different forms of entertainment, with staged fights and hunts. After the fall of Rome, it fell into disrepair, with people using the structure for different purposes, like shops, housing and religious institutions. It was also used as a fort till an earthquake knocked down one of the exterior walls. The idea for these time periods was to explore some art present in a room in the Colosseum, like a religious painting on a wall or pottery in a shop. The gallery would then go into the history of the time period and the significance of the room and art piece presented. 
 
 # Roles
