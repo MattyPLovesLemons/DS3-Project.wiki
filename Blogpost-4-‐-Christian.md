@@ -13,3 +13,7 @@ The last thing we need to keep in mind is making sure our scope isn't too big. I
 
 # Goals for the Next Week
 This week my main goals are to finally get circles working on my laptop and to do research on each time period to figure out what sound effects to start collecting for each as well as prepare for eventual texturing. What I have planned to do is to deep dive into the more niche parts of the history from the eras we choose to tell a never-before-heard story for each. All this research should help us get a real start on our planned idea coming to fruition, since it will help kick-start modeling for the artifacts as well as let us better understand the environments we will be creating with each room. 
+
+This is an example of what a room could potentially look like which Matt quickly drew up:
+![416934857-dc3c8793-527f-4569-ab56-c1a8fdd2fdd9](https://github.com/user-attachments/assets/ef864451-ad15-48c7-8ac0-86978a93b3df)
+
