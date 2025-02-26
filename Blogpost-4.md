@@ -1,5 +1,6 @@
 ---Blogpost for milestone 4---
-Meeting time:
+Meeting time: 45 minutes
+work time: 2 hours
 
 # Proposal and presentation
 Last milestone was the completion of our project proposal and presentation to the class\
@@ -14,6 +15,10 @@ Our lack of a demo certainly hurt us as it would of provided the audience with a
 Scope is an import part to talk about as we were quite ambitious in certain areas. Tasks for the remainder of the term projects will soon be delegated and it will be easier to define our scope and what is prioritized.   
 # Personal goals and tasks
 This week I will spend more time in circles and hopefully get a base for our project. While we have explored some small demo's I want to create the clear 3 stage "gallery" as quick as possible so the team can build upon it. There will not be too many final models in this first stage only the simple models needed to present the gallery space. Final models for many locations outside of the gallery space such as most of the Colosseum and view of Rome will be done by me once the foundations for our project is finished. The 3 spaces will be large enough to house artifacts and points of interest. They will be connected with teleport pads with a future goal of making these teleportation less jarring and more seemless.
+
+These images below are concepts in blender and a basis for the rough environments
+![crossSection](https://github.com/user-attachments/assets/843308a1-6d20-4367-997d-105da45cd446)
+![rooms](https://github.com/user-attachments/assets/38ac5c42-46b5-4bc7-8c16-46dcb184a5ca)
 
 # Team Goals for the upcoming week
 We will have to play a bit of catch up, getting a substantial portion of the virtual environment done as well as starting the object viewing system as well as the artifact curation and gallery flow.
