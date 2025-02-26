@@ -12,9 +12,13 @@ One part was to make sure the experiences is truly immersive by including sense 
 Our lack of a demo certainly hurt us as it would of provided the audience with a clear picture of what we envision. Progress in this department needs to be prioritized as it would be easy for us to fall behind with how fast pace everything this semester is.
 
 Scope is an import part to talk about as we were quite ambitious in certain areas. Tasks for the remainder of the term projects will soon be delegated and it will be easier to define our scope and what is prioritized.   
+# Personal goals and tasks
+This week I will spend more time in circles and hopefully get a base for our project. While we have explored some small demo's I want to create the clear 3 stage "gallery" as quick as possible so the team can build upon it. There will not be too many final models in this first stage only the simple models needed to present the gallery space. Final models for many locations outside of the gallery space such as most of the Colosseum and view of Rome will be done by me once the foundations for our project is finished. The 3 spaces will be large enough to house artifacts and points of interest. They will be connected with teleport pads with a future goal of making these teleportation less jarring and more seemless.
 
-# Goals for the upcoming week
+# Team Goals for the upcoming week
 We will have to play a bit of catch up, getting a substantial portion of the virtual environment done as well as starting the object viewing system as well as the artifact curation and gallery flow.
 
 We will meet up further to disuse Circes and the other software being used so everyone is on the same boat. Clear tasks in the trello will be assigned and be expected to have progress done before the next group and scrum meetings.
 
+Now that we have a clear goal and task delegation everyone feels confident on what to do and is passionate about this idea.
+I hope that we are in a much more confident mark in development by next week's milestone
