@@ -17,3 +17,8 @@ This week my main goals are to finally get circles working on my laptop and to d
 This is an example of what a room could potentially look like which Matt quickly drew up:
 ![416934857-dc3c8793-527f-4569-ab56-c1a8fdd2fdd9](https://github.com/user-attachments/assets/ef864451-ad15-48c7-8ac0-86978a93b3df)
 
+# Team Goals
+Our team's goal for this week is to have a solid idea of what each era will contain, both visually and spatially through sound as well as do a bit of catching up to where we should be at at this point in the term. 
+
+We will meet as well to make sure everyone has circles up and running and iron out any unfamiliarity so we are all comfortable using the software. We will then distribute the tasks properly through our Trello board, since we will be able to get a proper start now on the tasks we need to complete. 
+
