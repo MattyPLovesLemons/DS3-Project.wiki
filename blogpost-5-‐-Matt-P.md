@@ -10,7 +10,9 @@ Last Wednesday's in person meeting helped us decided on the objects we wanted to
 # My Progress, Successes and challenges
 This week I managed to get circles working and start the first era as well as modeling the starting area before the first era. I was able to read up on teleportation and movement options which will be discussed with the group next Wednesday so an option that we all like can be decided on. I did not get as much done as I wanted due to having little time as other projects were prioritized such as A3 in this class and studying for our 3D graphics midterm.
 
-The following image is sketches and notes on starting zone and the first era.  
+It is important to show different parts of the Arena so I will try and incorporate as many locations as I can. In the starting era I hope to show off the construction of the arena and the underground section.\
+![romimce](https://github.com/user-attachments/assets/8624defe-90c9-4c81-85c6-2d902396c54d)\
+Image showing a cross section of the Colosseum in its prime with all it's different sections.
 
 
 # Team progress
