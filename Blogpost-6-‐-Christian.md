@@ -14,4 +14,5 @@ This week our team started pulling our resources together to bring a beta versio
 
 # Next Steps
 
+As we get more modeling and assets completed, we will get closer and closer to having a fully functional product. I am looking forward to what we present for our beta presentation on Friday. Since we have most things compiled now, we are also now going to push everything onto github to make sure we have a central location with all our progress to continue pushing assets and such that are being worked on. 
 
