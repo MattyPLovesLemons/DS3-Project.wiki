@@ -10,4 +10,8 @@ This week I focused of getting UVs and textures onto our completed models. Below
 
 # Team Weekly Recap (OK Maybe we are so Back???)
 
- 
+This week our team started pulling our resources together to bring a beta version of our concept to life. Olivia M has been working on the technical part of our experience. She has been working on the grabbing and teleworking between rooms. Olivia F and Matt have been modeling the artifacts and room models respectively, getting the basic models at the very least ready for the beta. Alisha has been doing additional research for our artifacts, to make sure we have prompts ready for when that feature is implemented to the experience. Some challenges we have faced as a team though this past week was the moving of the midterm again disrupting our work schedules, as well other assignments getting in the way here and there. 
+
+# Next Steps
+
+
