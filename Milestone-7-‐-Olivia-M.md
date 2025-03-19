@@ -1,0 +1,8 @@
+# Recap?
+This week we met up for about 4 hours on Thursday to work on the beta, and then continued working on it after going home. We've got the intro and first area modelled and set up, as well as a few artifacts that the player can interact with and inspect. I think our presentation and demo went well overall! The only thing we didn't have working that we wanted for the beta was the navmesh, Matt made one and I added it in, but for some reason it didn't work? It may have something to do with the way the colosseum model is scaled down
+
+# Next stuff!
+I'm slightly limited in how fast I can add stuff by how fast models/textures get done, but I plan to add them in as they're completed, as well as any new areas. I want to get the navmesh working as a priority, so I can at least figure out why it's not working. Besides those, when I'm not adding objects I want to try testing with lighting and seeing if I can change the lighting in a way that makes it feel like it's a different time of day, as I think it could be something neat we could use for 'events' or something of that sort.
+
+![](https://pbs.twimg.com/media/Gl9oLooXIAIfy8I?format=jpg&name=large)
+^when I was initially setting up the colosseum I had an a-frame environment for skybox/ground/fun purposes. This resulted in me accidentally creating something that looks like it's out of journeygame. I mostly just thought it was interesting how the ground and skybox create an entirely different vibe
