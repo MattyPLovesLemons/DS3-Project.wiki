@@ -4,7 +4,8 @@ This week is the final stretch towards completing the project. (I wanted to hand
 ## Lessons Learnt
 I think our biggest lesson that was learnt across this term is our time management and our ability to adapt based on challenges. We started this project out rather slowly but once we cut our fairly large scope and decided what we wanted to do we were able to execute it and work well as a team in the process. I am super proud of the work everyone has done on our project. 
 
-_Edit as of Friday April 11th_
+## _Edit as of Friday April 11th_
+
 We met up on Thursday in the library at Carleton to finish the last parts of the project and to finish the slides. We presented our project at Art Engine and I think it went really well. All of our core functionalities were working across all the platforms. Matt did an amazing job on the Colosseum models and on the baked lighting (shout out Matt!!). Our team worked extremely well together and everyone today should be proud of the work that they completed. 
 
 Still I think our biggest lessons learnt were our time management skills because there were times where we could have allocated more time on the project so we could have had more technical features implemented. That is all a huge what-if scenario thought because the project our team was able to produce was visually incredible and had technical features that were fully implemented.
