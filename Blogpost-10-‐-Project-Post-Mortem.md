@@ -1,0 +1,21 @@
+# Presentations
+Before getting into the project itself there is the presentation to discuses that we did today. Overall I think the presentation went really well, none of us made major errors and kept the flow along. The only thing that could of been better is finishing the project quicker. There were a few bug fixes we needed to do the day of the presentation. Luckily everything got done with the current scope. Luckily we tested 10 minutes before the presentation because the ngrok bandwidth exceeded the limit for free users so I had time to make a new account and reset ngrok for it to work for the presentation. Only downside was that some environments took longer to load in the live demo due to just starting everything back up again.
+
+It was fun to see all the other presentations and the different galleries created. It was interesting seeing all the interpretations people had for this assignments.
+
+# Overall Project Thoughts
+This project overall was pretty good, while we did have some problems, we managed to prevailed in the end. 
+### The Team
+I think is one of the best teams I've had for projects. Everyone managed to contribute and communication was great. Originally we had some issues as some group members could not get mongo or some of the other server apps working. Another teammate had issues with their laptop breaking. While these originally were blows it was mitigated quite well as tasks were changed accordingly. Certain people modeled, coded, textured, and researched based on their abilities and strengths. Having a team where everyone gets things done and contributes felt great (I know that this is a low bar but that's how team projects are sometimes).  
+### The Idea
+I was really happy with the concept we went with. I always wanted to focus on a more historical topic so this was great. I originally wanted to do something a bit more local, like a certain building or street in Ottawa to explore across time but some teammates wanted to move away due to having a lot of Ottawa related projects in the past and wanted something new. The Idea of the colosseum was a good alternative however, as we could focus it on aspects that the general population do not know about. I really wanted to at least to focus on a place with a long history to have separate defined eras but as the colosseum is over 2000 years old I was good with this.
+
+I was in charge of the environment modelling and some of the code implementation.
+
+### Progression
+one challenge in this project was finding time to work on it. This semester was quite intensive and it always felt like I never had time to work on it. The first alpha presentations really helped get the ball rolling and after that steady progress was made. Even though we left a lot to the end we still got enough done. We didn't need to lower the scope too much, only removing some of the interactive experiences that span multiple eras.
+
+
+
+### Final Thoughts
+This class was really fun and I learned a lot. I was proud of a lot of things I made here. Thanks to Anthony for all this!!
