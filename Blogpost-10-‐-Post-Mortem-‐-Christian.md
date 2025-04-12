@@ -14,7 +14,11 @@ Our team was absolutely AMAZING!!!!!! I cannot stress that enough. Everyone cont
 
 ## Experience Concept
 
-The concept we went with, while not entirely unique since there were 2 groups with similar concepts, was really fun to play with, especially bringing different eras of the Colosseum to life and letting you feel like you are there 
+The concept we went with, while not entirely unique since there were 2 groups with similar concepts, was really fun to play with, especially bringing different eras of the Colosseum to life and letting you feel like you are there. Our main focus was trying to create a living art gallery. Our group as a collective immediately thought of architecture as our art medium and thought of buildings with historic significance. We brainstormed 11 buildings from around the world, including Ottawa, before settling on the Colosseum due to its rich over 2000 years of history, allowing us to tap into untold stories. We originally wanted to focus on 5 eras, but after consulting with our professor, he advised us to cut it down to 3 cause 5 would be too large of a scope. We ended up with 3 eras, representing peak Rome, Medieval times and the Colosseum now. Each era had 3 artifacts and a famous painting made during that era to represent that era's art. 
+
+I was personally in charge of texturing all our models as well as modeling a few objects like the iron clamp (which did not make it into our final product due to the feature having to be cut) and the end portal room. I also textured every object you see in the experience, with Matt then adding a few extra textures to the colosseum models and baking in lighting afterwards.  
+
+## 
 
 ![image](https://github.com/user-attachments/assets/70ada12c-44bc-47b0-a3f8-c9acfd176bb6)
 
