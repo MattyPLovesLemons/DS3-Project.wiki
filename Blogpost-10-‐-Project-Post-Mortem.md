@@ -13,9 +13,9 @@ I was really happy with the concept we went with. I always wanted to focus on a 
 I was in charge of the environment modelling and some of the code implementation.
 
 ### Progression
-one challenge in this project was finding time to work on it. This semester was quite intensive and it always felt like I never had time to work on it. The first alpha presentations really helped get the ball rolling and after that steady progress was made. Even though we left a lot to the end we still got enough done. We didn't need to lower the scope too much, only removing some of the interactive experiences that span multiple eras.
+one challenge in this project was finding time to work on it. This semester was quite intensive and it always felt like I never had time to work on it. The first alpha presentations really helped get the ball rolling and after that steady progress was made. Even though we left a lot to the end we still got enough done. We didn't need to lower the scope too much, only removing some of the interactive experiences that span multiple eras. The modelling on my end went well, with me even managing to get baked textures working so we can have lighting and shadows in our scenes.
 
-
+We did have some issues with people not being able to progress due to others not making enough progress on an item that relied on it but with frequent team meetings we were always able to get back on track quickly, mitigating any long halts.
 
 ### Final Thoughts
 This class was really fun and I learned a lot. I was proud of a lot of things I made here. Thanks to Anthony for all this!!
